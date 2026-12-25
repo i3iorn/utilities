@@ -13,10 +13,11 @@ setup(
     author_email='your-email@example.com',
     url='https://github.com/i3iorn/utilities.git',
     packages=find_packages(),
+    license='LicenseRef-MITNC-1.1',
+    license_files=['LICENSE'],
     install_requires=[],
     classifiers=[
         'Programming Language :: Python :: 3',
-        'License :: OSI Approved :: MIT License',
         'Operating System :: OS Independent',
     ],
     python_requires='>=3.7',
